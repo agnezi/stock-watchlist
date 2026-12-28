@@ -1,0 +1,8 @@
+# Programa
+python-bcb==0.5.1
+yfinance==1.9.0
+textual==8.2.8
+
+# Só para os testes
+pytest==9.2.0
+pytest-asyncio==1.5.0

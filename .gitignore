@@ -1,0 +1,15 @@
+# Ambiente e arquivos gerados
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Listas e números salvos pelo programa (ficam fora daqui; isto é só uma garantia)
+watchlists.json*
+cache.json*
+/detalhes.json*
+
+# Respostas gravadas do Yahoo Finance: os termos do Yahoo não permitem redistribuir.
+# Para criar as suas: python tests/gravar_dados.py e python tests/gravar_detalhes.py
+tests/dados/yahoo*.json
+tests/dados/detalhes*.json

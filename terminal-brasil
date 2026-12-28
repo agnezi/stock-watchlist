@@ -1,0 +1,9 @@
+#!/bin/zsh
+# Abre o Terminal Brasil. Pode ser chamado de qualquer pasta.
+cd "${0:A:h}" || exit 1
+if [[ ! -x .venv/bin/python ]]; then
+  echo "Falta instalar as dependências. Veja a seção Instalar do README."
+  exit 1
+fi
+printf '\033]0;Terminal Brasil\007'
+exec .venv/bin/python -m terminal_brasil "$@"
