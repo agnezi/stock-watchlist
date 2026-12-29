@@ -1,3 +1,6 @@
+<img width="1425" height="947" alt="image" src="https://github.com/user-attachments/assets/0f2bb6de-741e-4b87-827b-25d5c7d294b6" />
+
+
 # Terminal Brasil
 
 Painel financeiro no terminal, com dados do Banco Central (python-bcb) e do Yahoo Finance (yfinance).
